@@ -1,7 +1,7 @@
 {
   "name": "llm-walkie-talkie",
   "displayName": "LLM Walkie-Talkie",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "publisher": "drfox2025",
   "description": "A secure, token-efficient IDE integration bridge. Offload complex automated code patching and generation to external LLMs directly from Antigravity IDE.",
   "icon": "logo.png",
